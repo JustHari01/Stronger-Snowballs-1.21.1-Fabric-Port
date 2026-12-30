@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "strongersnowballs",
+  "version": "${version}",
+  "name": "Stronger Snowballs (Unofficial Port)",
+  "description": "Configurable snowball damage and slowness with entity type tags.",
+  "authors": [
+    "Darkhax"
+  ],
+  "contributors": [
+    "JustHari01 (port)"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/stronger-snowballs",
+    "sources": "https://github.com/JustHari01/Stronger-Snowballs-1.21.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/Stronger-Snowballs-1.21.1-Fabric-Port/issues"
+  },
+  "icon": "logo.png",
+  "license": "LGPL-2.1-only",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.darkhax.strongersnowballs.StrongerSnowballsFabric"
+    ]
+  },
+  "mixins": [
+    "strongersnowballs.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
